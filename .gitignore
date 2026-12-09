@@ -11,3 +11,4 @@ __pycache__/
 
 # Golden test snapshots (chứa dữ liệu giao dịch thật)
 /tests/golden_data/
+.venv/
